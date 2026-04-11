@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+runs/
+wandb/
+*.log
+
+# Data
+data/
+datasets/
+
+# Checkpoints / weights
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.env

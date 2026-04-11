@@ -1,0 +1,36 @@
+/root/autodl-tmp/backup_MoPE
+└── test3
+    ├── .ipynb_checkpoints
+    ├── data
+    │   └── iu_xray
+    │       └── images
+    │           └── images_normalized
+    ├── debug
+    │   └── route
+    ├── logs
+    │   ├── food101_test
+    │   │   ├── version_0
+    │   │   └── version_1
+    │   │       └── checkpoints
+    │   ├── food101_vit_test
+    │   │   └── version_0
+    │   ├── iuxray_gating_test
+    │   │   ├── version_0
+    │   │   ├── version_1
+    │   │   │   └── checkpoints
+    │   │   └── version_2
+    │   │       └── checkpoints
+    │   ├── iuxray_real_baseline
+    │   │   └── version_0
+    │   │       └── checkpoints
+    │   └── iuxray_test
+    │       ├── version_0
+    │       └── version_1
+    │           └── checkpoints
+    ├── models
+    │   └── __pycache__
+    ├── pretrained
+    └── utils
+        └── __pycache__
+
+33 directories

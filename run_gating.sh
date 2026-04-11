@@ -1,0 +1,1 @@
+python main_classify.py --exp_name iuxray_gating_test --backbone vitb --use_vpt --use_pbert --fuse_method mope --dataset iuxray --prompt_length 6 --moe_n_experts 4 --t_prompt_length 4 --lr_vis 4e-4 --lr_text 5e-4 --w_imp 0.01 --w_gate 0.5 --batch-size 64 --num-workers 8

@@ -1,0 +1,71 @@
+/root/autodl-tmp/backup_MoPE
+└── test3
+    ├── .DS_Store
+    ├── .gitignore
+    ├── .ipynb_checkpoints
+    │   └── run_gating-checkpoint.sh
+    ├── README.md
+    ├── data
+    │   └── iu_xray
+    ├── debug
+    │   └── route
+    ├── debug.zip
+    ├── fig_overview-v2.png
+    ├── fig_overview.jpg
+    ├── food101.sh
+    ├── logs
+    │   ├── food101_test
+    │   ├── food101_vit_test
+    │   ├── iuxray_gating_test
+    │   ├── iuxray_real_baseline
+    │   └── iuxray_test
+    ├── main_classify.py
+    ├── mmimdb.sh
+    ├── model_dirs.txt
+    ├── model_full_tree.txt
+    ├── model_structure.txt
+    ├── models
+    │   ├── __init__.py
+    │   ├── __pycache__
+    │   ├── bart.py
+    │   ├── bert.py
+    │   ├── bow.py
+    │   ├── classifier.py
+    │   ├── clip_model.py
+    │   ├── decoder_heads.py
+    │   ├── pool_vit.py
+    │   ├── resnet.py
+    │   ├── segformer.py
+    │   ├── segmentor.py
+    │   ├── swin.py
+    │   ├── vit.py
+    │   └── wav2vec.py
+    ├── mope.zip
+    ├── pretrained
+    │   └── swin_base_patch4_window7_224_22k.pth
+    ├── requirements.txt
+    ├── route_example.png
+    ├── run_gating.sh
+    ├── run_gating_iuxray.bat
+    ├── run_tb.bat
+    ├── snlive.sh
+    └── utils
+        ├── __init__.py
+        ├── __pycache__
+        ├── arrow_frames.py
+        ├── dataset_downsample.py
+        ├── datasets.py
+        ├── debug_utils.py
+        ├── extract_audio.sh
+        ├── helpers.py
+        ├── meter.py
+        ├── optimizer.py
+        ├── process_food_101.py
+        ├── process_mm_imdb.py
+        ├── process_mmsd_video.py
+        ├── scheduler.py
+        ├── transforms.py
+        ├── vocab.py
+        └── vocal_separation.py
+
+17 directories, 51 files
